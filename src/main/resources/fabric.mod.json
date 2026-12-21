@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hand_phone",
+  "version": "${version}",
+  "name": "Hand Phone",
+  "description": "A working phone you can pull up with a keybind: calculator, snake, flappy bird, chess vs a bot, fake calls and messages, wallpapers and cases.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "com.example.phone.PhoneMod" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
