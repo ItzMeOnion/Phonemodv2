@@ -12,7 +12,8 @@ public class Flappy implements AppView {
 
     private static final int PW = 176, PH = 300, GROUND = 26;
     private static final int BIRD_X = 50;
-    private static final double GRAV = 900, FLAP = -300, SPEED = 70, GAP = 88, SPACING = 118;
+    private static final double GRAV = 900, FLAP = -300, SPEED = 70;
+    private static final int GAP = 88, SPACING = 118;
     private static final int PIPE_W = 28;
 
     private final Random rng = new Random();
